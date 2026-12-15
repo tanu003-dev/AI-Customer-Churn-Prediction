@@ -2,6 +2,6 @@ fastapi
 uvicorn
 pandas
 joblib
-scikit-learn
 streamlit
 requests
+scikit-learn==1.9.1
